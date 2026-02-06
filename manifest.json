@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Frog Counter",
+  "version": "1.3",
+  "description": "FROG COUNTER - твой личный помощник-лягушка - счётчик задач. «Метод лягушки» — это популярная техника тайм-менеджмента, призывающая выполнять неприятные, но важные задачи. Укрепляй дисциплину и мотивируйся - ты делаешь то что НАДО.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "frog.png",
+    "48": "frog.png",
+    "128": "frog.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "frog.png"
+  }
+}

@@ -1,0 +1,39 @@
+body {
+  width: 200px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f0fff0;
+}
+
+.container {
+  padding: 20px;
+}
+
+#counter {
+  font-size: 40px;
+  margin: 10px 0;
+  color: #2e8b57;
+}
+
+.frog {
+  font-size: 80px;
+  cursor: pointer;
+  display: inline-block;
+  transition: transform 0.1s; /* Плавность анимации */
+  user-select: none; /* Чтобы текст не выделялся при кликах */
+}
+
+/* Класс, который будет добавляться при клике через JS */
+.frog.bounce {
+  transform: scale(1.2); /* Увеличиваем на 20% */
+}
+
+button {
+  margin-top: 20px;
+  padding: 5px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #2e8b57;
+  color: white;
+}
